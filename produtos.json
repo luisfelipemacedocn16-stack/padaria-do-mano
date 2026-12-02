@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nome": "Pão francês",
+    "preco": 15,
+    "unidade": "kg"
+  },
+  {
+    "id": 2,
+    "nome": "Leite",
+    "preco": 5,
+    "unidade": "un"
+  },
+  {
+    "id": 3,
+    "nome": "Café",
+    "preco": 18,
+    "unidade": "un"
+  },
+  {
+    "id": 4,
+    "nome": "Bolo",
+    "preco": 12,
+    "unidade": "un"
+  }
+]
